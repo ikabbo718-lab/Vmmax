@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sur</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Sur</h1>
+    <input id="search" type="search" placeholder="Songs or artists" hidden>
+    <div id="chips" class="chips"></div>
+    <h2 id="heading"></h2>
+    <p id="msg"></p>
+    <div id="list"></div>
+  </main>
+
+  <div class="bottom">
+    <div id="mini" hidden>
+      <button id="openBtn"></button>
+      <button id="miniPlay">Play</button>
+    </div>
+    <nav id="tabs"></nav>
+  </div>
+
+  <section id="player" hidden>
+    <button id="close">Close</button>
+    <img id="cover" alt="">
+    <h2 id="title"></h2>
+    <p id="artist"></p>
+    <input id="seek" type="range" value="0" min="0">
+    <p id="time"></p>
+    <div class="chips">
+      <button id="prev">Prev</button>
+      <button id="play">Play</button>
+      <button id="next">Next</button>
+      <button id="shuffle">Shuffle</button>
+    </div>
+    <div class="chips">
+      <button id="like">Like</button>
+      <a id="download">Download</a>
+      <button id="share">Share</button>
+      <button id="speed">Speed 1x</button>
+    </div>
+    <h3>More from artist</h3>
+    <div id="more"></div>
+  </section>
+
+  <audio id="audio"></audio>
+  <script src="app.js"></script>
+</body>
+</html>
